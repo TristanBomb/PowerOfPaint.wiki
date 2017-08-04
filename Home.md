@@ -1,10 +1,10 @@
 Welcome to the Power of Paint wiki!
 
 # Paint Types
-[Repulsion Paint](repulsion)  
-[Propulsion Paint](propulsion)
+[Repulsion Paint](Repulsion-Paint)  
+[Propulsion Paint](Propulsion-Paint)
 
 # Items
-[Water Bomb](waterbomb)  
-[Paint Bomb](paintbomb)  
-[Paint Gun (NYI)](paintgun)
+[Water Bomb](Water-Bombs)  
+[Paint Bomb](Paint-Bombs)  
+[Paint Gun (NYI)](Paint-Gun)
