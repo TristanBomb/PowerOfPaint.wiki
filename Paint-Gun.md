@@ -1,0 +1,2 @@
+## Not Yet Implemented
+This feature hasn't yet been added to the mod. In the future, it will allow you to fire paint in a more controlled matter, and allowing the use of canisters to hold the paint. Stay tuned!
